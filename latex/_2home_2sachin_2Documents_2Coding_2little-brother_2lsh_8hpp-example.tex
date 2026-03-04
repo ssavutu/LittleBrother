@@ -1,0 +1,37 @@
+\doxysection{/home/sachin/\+Documents/\+Coding/little-\/brother/lsh.\+hpp}
+\hypertarget{_2home_2sachin_2Documents_2Coding_2little-brother_2lsh_8hpp-example}{}\label{_2home_2sachin_2Documents_2Coding_2little-brother_2lsh_8hpp-example}Creates shingles of size k from a vector of floats.
+
+Creates shingles of size k from a vector of floats.
+\begin{DoxyParams}[1]{Parameters}
+\mbox{\texttt{ in}}  & {\em vector} & The vector from which the shingles are created. \\
+\hline
+\mbox{\texttt{ in}}  & {\em k} & The number of floats in a shingle. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+Returns a vector of vectors. 
+\end{DoxyReturn}
+\begin{DoxyNote}{Note}
+A shingle is a sliding window of \textquotesingle{}k\textquotesingle{} consecutive elements. 
+\end{DoxyNote}
+\begin{DoxyWarning}{Warning}
+If k is larger than the length of the vector the output will be empty.
+\end{DoxyWarning}
+std\+:vector$<$float$>$ data = \{1.\+1, 1.\+2\}
+
+
+\begin{DoxyCodeInclude}{0}
+\DoxyCodeLine{\textcolor{preprocessor}{\#ifndef\ LSH\_HPP}}
+\DoxyCodeLine{\textcolor{preprocessor}{\#define\ LSH\_HPP}}
+\DoxyCodeLine{}
+\DoxyCodeLine{\textcolor{preprocessor}{\#include\ <vector>}}
+\DoxyCodeLine{}
+\DoxyCodeLine{}
+\DoxyCodeLine{\textcolor{keyword}{namespace\ }lsh\ \{}
+\DoxyCodeLine{\ \ \ \ std::vector<float>\ create\_k\_shingles(std::vector<float>\ vector,\ \textcolor{keywordtype}{int}\ k);}
+\DoxyCodeLine{\}}
+\DoxyCodeLine{}
+\DoxyCodeLine{\textcolor{preprocessor}{\#endif}}
+
+\end{DoxyCodeInclude}
+ 

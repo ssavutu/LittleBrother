@@ -1,15 +1,13 @@
-#include <string>
-#include <vector>
+#include "embedding.hpp"
+#include <utility>
 
-class Embedding {
-private:
-  std::vector<float> representation;
-  std::string document;
+Embedding::Embedding() = default;
 
-public:
-  Embedding() = default;
-  Embedding(std::vector<float> representation, std::string document);
+Embedding::Embedding(std::vector<float> representation, std::string document)
+    : representation(std::move(representation)), document(std::move(document)) {}
 
-  std::vector<float> get_representation() { return representation; }
-  std::string get_document() { return document; }
-};
+const std::vector<float> &Embedding::get_representation() const {
+  return representation;
+}
+
+const std::string &Embedding::get_document() const { return document; }

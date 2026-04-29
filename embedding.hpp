@@ -13,8 +13,8 @@ public:
   Embedding();
   Embedding(std::vector<float> representation, std::string document);
 
-  std::vector<float> get_representation();
-  std::string get_document();
+  const std::vector<float> &get_representation() const;
+  const std::string &get_document() const;
 };
 
 #endif

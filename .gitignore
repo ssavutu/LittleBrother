@@ -1,2 +1,3 @@
 .codex
 *.o
+.vscode/settings.json

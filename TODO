@@ -1,0 +1,10 @@
+- [ ] Node
+- [ ] HNSW graph
+- [ ] Distance (l2, cosine)
+- [ ] Minheap
+- [ ] Maxheap
+- [ ] Random level generator
+- [ ] Search layer
+- [ ] Select neighbors algo
+- [ ] Insert algo
+- [ ] KNN search
